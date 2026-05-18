@@ -1,5 +1,6 @@
 ## Hola bien 👋
-bienvenidos yo soy Ruth
+Bienvenidos!!!
+Mi nombre es Ruth
 <!--
 **6652705-sketch/6652705-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
